@@ -1,4 +1,4 @@
-This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop Box  
+This shows how to setup the buildsystem for the "Coolstream HD2" settop boxes  
 
 
 * Install needed packages for Ubuntu
