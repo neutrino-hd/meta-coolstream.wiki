@@ -15,7 +15,7 @@ This shows how to setup the buildsystem for the "Coolstream HD2" settop boxes
 
 `git clone -b rocko git://git.yoctoproject.org/poky`
 
-* Clone meta layer for neutrino and hd2 into the poky folder
+* Clone meta layer for neutrino and coolstream into the poky folder
 
 `cd poky`
 
